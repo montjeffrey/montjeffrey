@@ -11,6 +11,7 @@ automations that talk to real APIs and recover when those APIs misbehave.
 
 **Available** for automation, SecDevOps and small-business web projects, and
 for roles where security and automation are the job. [Work with me ↓](#work-with-me)
+You can sponsor my open-source work: [how it works ↓](#sponsor-this-work)
 
 ### Cybersecurity
 
@@ -93,6 +94,22 @@ here on its own.
 
 <sub>Updated 2026-11-30 · rebuilt daily from the GitHub API by [oss/update.py](oss/update.py)</sub>
 <!-- OSS:END -->
+
+### Sponsor this work
+
+The open-source work above happens outside paid hours.
+[**Sponsoring me**](https://github.com/sponsors/montjeffrey) buys more of it,
+and decides what I look at first.
+
+| | |
+|---|---|
+| **From $1 a month** | Keeps the upstream fixes and reviews coming. Every sponsor is listed. |
+| **From $50 a month** | You name one open-source issue a month, in any project, and I investigate it. |
+| **From $250 a month** | Reserved hours every month on the open-source issues your team depends on: each one reproduced, fixed where I can, and sent upstream as a tested pull request. |
+
+One-time and custom amounts work too. What I can promise is my time and a
+pull request with evidence behind it. Whether a project merges it is up to its
+maintainers, and I won't pretend otherwise.
 
 ### Capture the flag
 
@@ -202,6 +219,7 @@ and I'll tell you honestly whether I'm the right person for it.
 
 [montjeffrey.dev](https://montjeffrey.dev) ·
 [Portfolio](https://github.com/montjeffrey/portfolio) ·
+[Sponsor](https://github.com/sponsors/montjeffrey) ·
 [montjeffrey@gmail.com](mailto:montjeffrey@gmail.com) · New Jersey
 
 <sub>Every image here is hand-placed pixel art, animated in pure SVG with no
